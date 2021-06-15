@@ -1,1 +1,3 @@
-Welcome to the escape-room-maker wiki!
+## Escape Room Maker
+
+The Escape Room Maker is a comprehensive solution for creating, distributing, and playing custom tile-based puzzle environments. Users will have access to a map creation interface where they can design a maze filled with puzzles that players will need to navigate and escape from. The maps will be publishable to a library of the community’s previously created maps which can be explored and played.
