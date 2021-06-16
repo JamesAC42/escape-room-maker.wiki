@@ -28,7 +28,7 @@
 5. `cd` into the directory called `front/` and run `npm install` again.
 6. Run the PostgreSQL server and create a database called escaperoom
 7. Create a file in the root folder called `pw.json`.
-9. Copy and paste the following inside the file, replacing `[username]` and `[password]` with the username and password you created when installing PostgreSQL
+9. Copy and paste the following inside the file, replacing `[username]` and `[password]` with the username and password you created when installing PostgreSQL. (The values must also have quotation marks surrounding them)
 
 ```
 {
