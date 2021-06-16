@@ -25,7 +25,7 @@
 2. Clone the repository (or your fork if not a collaborator)
 3. Open a terminal and navigate to the root folder
 4. Run the command `npm install`
-5. `cd` into the directory called `/front/` and run `run install` again.
+5. `cd` into the directory called `front/` and run `npm install` again.
 6. Run the PostgreSQL server and create a database called escaperoom
 7. Create a file in the root folder called `pw.json`.
 9. Copy and paste the following inside the file, replacing `[username]` and `[password]` with the username and password you created when installing PostgreSQL
@@ -48,7 +48,7 @@
 ### Running the application
 
 1. Run the PostgreSQL and redis server
-2. Open two terminals. In one, navigate to the root folder of the project. In the other, navigate to the directory called `/front/`
+2. Open two terminals. In one, navigate to the root folder of the project. In the other, navigate to the directory called `front/`
 3. In the root, run `npm run dev`. This starts the web server.
 4. In the client, run 'npm start`. This starts the React dev server.
 5. In a browser, navigate to `localhost:3001` to view the client application.
