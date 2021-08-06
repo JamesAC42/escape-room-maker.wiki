@@ -44,6 +44,13 @@
     "secureSession":false
 }
 ```
+11. Create a file in the root called `redisPw.json` and paste the following:
+
+```
+{
+    "pw":""
+}
+```
 
 ### Running the application
 
