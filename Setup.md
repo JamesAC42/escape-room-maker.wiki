@@ -33,7 +33,7 @@
 
 7. Create a new file in the root level of the source code called `pw.json`
 
-    a. Type the following text into this file, but replace `[username]` and `[password]` with the username and password you assigned to the user when initializing the PostgreSQL database.
+    1. Type the following text into this file, but replace `[username]` and `[password]` with the username and password you assigned to the user when initializing the PostgreSQL database.
 
 ````
 {
@@ -42,11 +42,11 @@
 }
 ````
 
-    b. Save the file and close it.
+    2. Save the file and close it.
 
 8. Create another file in the same location called `config.json`.
 
-    a. Type the following text into the file:
+    1. Type the following text into the file:
 
 ````
 {
@@ -54,11 +54,11 @@
 }
 ````
 
-    b. Save the file and close it.
+    2. Save the file and close it.
 
 9. Create one more file in the same location called `redisPw.json`
 
-    a. Type the following text into the file, exactly:
+    1. Type the following text into the file, exactly:
 
 ````
 {
@@ -66,18 +66,18 @@
 }
 ````
 
-    b. Save the file and close it.
+    2. Save the file and close it.
 
 10. Find the installation location of the Redis database you installed, ensure the server is running. If not, run the executable called `redis-server.exe`
 11. Finally, to run the application:
 
-    a. Make sure that the PostgreSQL and the Redis server are both running. If not, locate their installation executables and run them.
-    b. Open two terminals.
-    c. In the first terminal, navigate to the root folder of the source code.
+    1. Make sure that the PostgreSQL and the Redis server are both running. If not, locate their installation executables and run them.
+    2. Open two terminals.
+    3. In the first terminal, navigate to the root folder of the source code.
         1. Run the command `npm run dev`
         2. The web server is now running on `localhost:3501`
-    d. In the second terminal, navigate to the folder named `front/` in the source code
+    4. In the second terminal, navigate to the folder named `front/` in the source code
         1. Run the command `npm start`
         2. The React development server is now running on `localhost:3001`
         3. Open a web browser and enter “localhost:3001” into the URL bar. You should see the Escape Room home page render. 
-    e. The front and back end of the application are now running and operational. 
+    5. The front and back end of the application are now running and operational. 
