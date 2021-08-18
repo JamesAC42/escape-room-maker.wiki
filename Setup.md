@@ -42,7 +42,7 @@
 }
 ````
 
-    2. Save the file and close it.
+    1. Save the file and close it.
 
 8. Create another file in the same location called `config.json`.
 
@@ -54,7 +54,7 @@
 }
 ````
 
-    2. Save the file and close it.
+    1. Save the file and close it.
 
 9. Create one more file in the same location called `redisPw.json`
 
@@ -66,7 +66,7 @@
 }
 ````
 
-    2. Save the file and close it.
+    1. Save the file and close it.
 
 10. Find the installation location of the Redis database you installed, ensure the server is running. If not, run the executable called `redis-server.exe`
 11. Finally, to run the application:
