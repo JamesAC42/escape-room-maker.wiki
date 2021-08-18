@@ -21,15 +21,15 @@
 5. Change directories into `front/` and run `npm install` once again
 6. Find the PostgreSQL executable that was installed and make sure the service is running
 
-    a. Open the pgAdmin application that was installed along with PostgreSQL
-    b. Create a new user when prompted - remember the username and password you create
-    c. Expand the tree on the left until you see a node that says “Databases”
-    d. Right click `Databases -> Create -> Database`. Give it the name “escaperoom” and click “Save”
-    e. Right click the newly created database node under “Databases” called “escaperoom”. Click “Query Tool”. A text editor will appear on the right.
-    f. In a separate file explorer, find the project files located in `src/sql/`. There should be 3 files called `CREATE_MAPS.sql`, `CREATE_USERS.sql`, and `CREATE_REVIEWS.sql`.
-    g. Open any of the 3 files and copy the text inside to the clipboard. Paste the text into the text editor that you opened in pgAdmin. 
-    h. Click the small Play button in the top menu bar above the text editor to run the SQL query. It is labeled “Execute/Refresh (F5)” when you hover over it.
-    i. Repeat steps g and h for the remaining 2 `.sql` files.
+    1. Open the pgAdmin application that was installed along with PostgreSQL
+    2. Create a new user when prompted - remember the username and password you create
+    3. Expand the tree on the left until you see a node that says “Databases”
+    4. Right click `Databases -> Create -> Database`. Give it the name “escaperoom” and click “Save”
+    5. Right click the newly created database node under “Databases” called “escaperoom”. Click “Query Tool”. A text editor will appear on the right.
+    6. In a separate file explorer, find the project files located in `src/sql/`. There should be 3 files called `CREATE_MAPS.sql`, `CREATE_USERS.sql`, and `CREATE_REVIEWS.sql`.
+    7. Open any of the 3 files and copy the text inside to the clipboard. Paste the text into the text editor that you opened in pgAdmin. 
+    8. Click the small Play button in the top menu bar above the text editor to run the SQL query. It is labeled “Execute/Refresh (F5)” when you hover over it.
+    9. Repeat steps 7 and 8 for the remaining 2 `.sql` files.
 
 7. Create a new file in the root level of the source code called `pw.json`
 
