@@ -1,62 +1,78 @@
-## Stack 
+**How to Deploy**
 
-### Front End
+1. Please install the following before beginning:
+    * Node.js 14.17.4 [https://nodejs.org/en/](https://nodejs.org/en/)
+    * PostgreSQL 4.26 [https://www.postgresql.org/download/](https://www.postgresql.org/download/)
+    * Redis Stable 6.2 [https://redis.io/download](https://redis.io/download)
+    * If you plan on making open source contributions, you will also need to install Git for version control [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-- React.js + Redux
-- SCSS
-
-### Back End
-
-- Node.js
-- Express.js
-- Redis
-- PostgreSQL
-
-### Setting up the development environment
-
-1. First, you must have the following installed:
-
-    - git
-    - node.js
-    - npm
-    - redis
-    - PostgreSQL
-
-2. Clone the repository (or your fork if not a collaborator)
-3. Open a terminal and navigate to the root folder
+2. After installing all of the above software, download the source code from [https://github.com/JamesAC42/escape-room-maker.git](https://github.com/JamesAC42/escape-room-maker.git) by either of the following methods:
+    * Method 1
+        1. Open a terminal, navigate to the desired destination folder, and run the command:
+        2. `git clone https://github.com/JamesAC42/escape-room-maker.git`
+    * Method 2
+        1. Visit [https://github.com/JamesAC42/escape-room-maker](https://github.com/JamesAC42/escape-room-maker)
+        2. Click the green button that says “Code”
+        3. Click “Download ZIP” to download a .zip file containing the source code
+        4. Choose where you want to download the file
+        5. Extract the contents of the zip folder into the desired directory
+3. Open a terminal and navigate to the root directory of the source code that you just downloaded. 
 4. Run the command `npm install`
-5. `cd` into the directory called `front/` and run `npm install` again.
-6. Run the PostgreSQL server and create a database called escaperoom
-7. Create a file in the root folder called `pw.json`.
-9. Copy and paste the following inside the file, replacing `[username]` and `[password]` with the username and password you created when installing PostgreSQL. (The values must also have quotation marks surrounding them)
+5. Change directories into `front/` and run `npm install` once again
+6. Find the PostgreSQL executable that was installed and make sure the service is running
+    a. Open the pgAdmin application that was installed along with PostgreSQL
+    b. Create a new user when prompted - remember the username and password you create
+    c. Expand the tree on the left until you see a node that says “Databases”
+    d. Right click `Databases -> Create -> Database`. Give it the name “escaperoom” and click “Save”
+    e. Right click the newly created database node under “Databases” called “escaperoom”. Click “Query Tool”. A text editor will appear on the right.
+    f. In a separate file explorer, find the project files located in `src/sql/`. There should be 3 files called `CREATE_MAPS.sql`, `CREATE_USERS.sql`, and `CREATE_REVIEWS.sql`.
+    g. Open any of the 3 files and copy the text inside to the clipboard. Paste the text into the text editor that you opened in pgAdmin. 
+    h. Click the small Play button in the top menu bar above the text editor to run the SQL query. It is labeled “Execute/Refresh (F5)” when you hover over it.
+    i. Repeat steps g and h for the remaining 2 `.sql` files.
 
-```
+7. Create a new file in the root level of the source code called `pw.json`
+    a. Type the following text into this file, but replace `[username]` and `[password]` with the username and password you assigned to the user when initializing the PostgreSQL database.
+
+````
 {
-    "username": [username],
+    "username": [username]
     "password": [password]
 }
-```
+````
 
-10. Create a file in the root called `config.json` and paste the following:
+    b. Save the file and close it.
 
-```
+8. Create another file in the same location called `config.json`.
+    a. Type the following text into the file:
+
+````
 {
     "secureSession":false
 }
-```
-11. Create a file in the root called `redisPw.json` and paste the following:
+````
 
-```
+    b. Save the file and close it.
+
+9. Create one more file in the same location called `redisPw.json`
+    a. Type the following text into the file, exactly:
+
+````
 {
     "pw":""
 }
-```
+````
 
-### Running the application
+    b. Save the file and close it.
 
-1. Run the PostgreSQL and redis server
-2. Open two terminals. In one, navigate to the root folder of the project. In the other, navigate to the directory called `front/`
-3. In the root, run `npm run dev`. This starts the web server.
-4. In the client, run 'npm start`. This starts the React dev server.
-5. In a browser, navigate to `localhost:3001` to view the client application.
-6. You can also navigate to `localhost:3501/api/testReq` to make sure the API is running. You should get some foobar JSON.
+10. Find the installation location of the Redis database you installed, ensure the server is running. If not, run the executable called `redis-server.exe`
+11. Finally, to run the application:
+    a. Make sure that the PostgreSQL and the Redis server are both running. If not, locate their installation executables and run them.
+    b. Open two terminals.
+    c. In the first terminal, navigate to the root folder of the source code.
+        1. Run the command `npm run dev`
+        2. The web server is now running on `localhost:3501`
+    d. In the second terminal, navigate to the folder named `front/` in the source code
+        1. Run the command `npm start`
+        2. The React development server is now running on `localhost:3001`
+        3. Open a web browser and enter “localhost:3001” into the URL bar. You should see the Escape Room home page render. 
+    e. The front and back end of the application are now running and operational. 
