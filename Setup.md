@@ -20,6 +20,7 @@
 4. Run the command `npm install`
 5. Change directories into `front/` and run `npm install` once again
 6. Find the PostgreSQL executable that was installed and make sure the service is running
+
     a. Open the pgAdmin application that was installed along with PostgreSQL
     b. Create a new user when prompted - remember the username and password you create
     c. Expand the tree on the left until you see a node that says “Databases”
@@ -31,6 +32,7 @@
     i. Repeat steps g and h for the remaining 2 `.sql` files.
 
 7. Create a new file in the root level of the source code called `pw.json`
+
     a. Type the following text into this file, but replace `[username]` and `[password]` with the username and password you assigned to the user when initializing the PostgreSQL database.
 
 ````
@@ -43,6 +45,7 @@
     b. Save the file and close it.
 
 8. Create another file in the same location called `config.json`.
+
     a. Type the following text into the file:
 
 ````
@@ -54,6 +57,7 @@
     b. Save the file and close it.
 
 9. Create one more file in the same location called `redisPw.json`
+
     a. Type the following text into the file, exactly:
 
 ````
@@ -66,6 +70,7 @@
 
 10. Find the installation location of the Redis database you installed, ensure the server is running. If not, run the executable called `redis-server.exe`
 11. Finally, to run the application:
+
     a. Make sure that the PostgreSQL and the Redis server are both running. If not, locate their installation executables and run them.
     b. Open two terminals.
     c. In the first terminal, navigate to the root folder of the source code.
